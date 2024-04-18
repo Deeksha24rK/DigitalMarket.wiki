@@ -12,6 +12,6 @@ A digital marketplace refers to an online platform where goods or services are b
 
 `npx shadcn-ui@latest init`
 
-√ Which style would you like to use? » Default
-√ Which color would you like to use as base color? » Slate
+√ Which style would you like to use? » Default\
+√ Which color would you like to use as base color? » Slate\
 √ Would you like to use CSS variables for colors? ... no / **yes**
