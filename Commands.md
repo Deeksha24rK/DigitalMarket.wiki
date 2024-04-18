@@ -9,6 +9,7 @@ A digital marketplace refers to an online platform where goods or services are b
 `code .`
 
 # Shadcn UI Library
+[https://ui.shadcn.com/](https://ui.shadcn.com/)
 
 `npx shadcn-ui@latest init`
 
@@ -16,6 +17,7 @@ A digital marketplace refers to an online platform where goods or services are b
 √ Which color would you like to use as base color? » Slate\
 √ Would you like to use CSS variables for colors? ... no / **yes**
 
-# Icons - Lucide
+# Icons - Lucide 
+[https://lucide.dev/](https://lucide.dev/)
 
 `npm add lucide-react`
