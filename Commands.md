@@ -34,5 +34,5 @@ A digital marketplace refers to an online platform where goods or services are b
 # **Extra:**
 
 Locale for India - en_IN\
-Currency- INR
+Currency - INR
 
