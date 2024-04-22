@@ -28,7 +28,10 @@ A digital marketplace refers to an online platform where goods or services are b
 #
 `npx shadcn-ui@latest add separator`
 
-#**Note:**
+#Express Server
+`npm add express`
+
+#**Extra:**
 
 locale for India => en_IN\
 currency => INR
