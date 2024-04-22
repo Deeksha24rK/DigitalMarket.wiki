@@ -17,16 +17,16 @@ A digital marketplace refers to an online platform where goods or services are b
 √ Which color would you like to use as base color? » Slate\
 √ Would you like to use CSS variables for colors? ... no / **yes**
 
-# Icons - Lucide 
-[https://lucide.dev/](https://lucide.dev/)
-
-`npm add lucide-react`
-
 #
 `npx shadcn-ui@latest add sheet`
 
 #
 `npx shadcn-ui@latest add separator`
+
+# Icons - Lucide 
+[https://lucide.dev/](https://lucide.dev/)
+
+`npm add lucide-react`
 
 # Express Server
 `npm add express`
