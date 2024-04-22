@@ -25,3 +25,6 @@ A digital marketplace refers to an online platform where goods or services are b
 #
 `npx shadcn-ui@latest add sheet`
 
+#
+`npx shadcn-ui@latest add separator`
+
