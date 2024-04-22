@@ -28,11 +28,11 @@ A digital marketplace refers to an online platform where goods or services are b
 #
 `npx shadcn-ui@latest add separator`
 
-#Express Server
+# Express Server
 `npm add express`
 
 # **Extra:**
 
-locale for India => en_IN\
-currency => INR
+Locale for India - en_IN\
+Currency- INR
 
