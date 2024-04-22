@@ -21,3 +21,7 @@ A digital marketplace refers to an online platform where goods or services are b
 [https://lucide.dev/](https://lucide.dev/)
 
 `npm add lucide-react`
+
+#
+`npx shadcn-ui@latest add sheet`
+
