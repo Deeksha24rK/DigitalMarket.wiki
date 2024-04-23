@@ -56,6 +56,8 @@ ongodb`
 
 `npm i ts-node`
 
+`npm add react-hook-form @hookform/resolvers zod sonner`
+
 # **Extra:**
 
 Locale for India - en_IN\
