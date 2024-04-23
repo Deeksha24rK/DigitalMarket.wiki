@@ -35,6 +35,10 @@ A digital marketplace refers to an online platform where goods or services are b
 
 `npm add dotenv`
 
+#Payload 
+
+`npm add payload`
+
 # **Extra:**
 
 Locale for India - en_IN\
