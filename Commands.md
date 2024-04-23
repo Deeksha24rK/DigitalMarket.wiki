@@ -55,3 +55,8 @@ ongodb`
 Locale for India - en_IN\
 Currency - INR
 
+# Authentication Workflow
+
+
+![verify-email](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/09718eed-3aa1-4164-9ceb-a14d3fda311f)
+
