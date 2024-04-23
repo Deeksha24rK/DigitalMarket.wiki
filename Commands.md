@@ -48,6 +48,8 @@ ongodb`
 
 `npm add -D nodemon`
 
+`npm i ts-node`
+
 # **Extra:**
 
 Locale for India - en_IN\
