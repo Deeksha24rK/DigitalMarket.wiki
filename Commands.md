@@ -10,6 +10,9 @@ A digital marketplace refers to an online platform where goods or services are b
 # Settings
 
 `"dev": "cross-env PAYLOAD_CONFIG_PATH=src/payload.config.ts nodemon"`
+
+` "generate:types": "cross-env PAYLOAD_CONFIG_PATH=src/payload.config.ts payload generate:types"`
+
 # Shadcn UI Library
 [https://ui.shadcn.com/](https://ui.shadcn.com/)
 
