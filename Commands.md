@@ -64,6 +64,8 @@ ongodb`
 
 `npm add react-hook-form @hookform/resolvers zod sonner`
 
+`npm add nodemailer`
+
 # **Extra:**
 
 Locale for India - en_IN\
