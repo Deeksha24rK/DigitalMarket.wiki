@@ -66,6 +66,8 @@ ongodb`
 
 `npm add nodemailer`
 
+`npm add -D @types/nodemailer`
+
 # **Extra:**
 
 Locale for India - en_IN\
