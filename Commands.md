@@ -79,3 +79,6 @@ Currency - INR
 ![verify-email](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/09718eed-3aa1-4164-9ceb-a14d3fda311f)
 
 ![users](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/eb523bd1-f7b0-45a8-ae4e-82d0d9757b33)
+
+![image](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/8b877dbc-8916-4810-b447-814af382319d)
+
