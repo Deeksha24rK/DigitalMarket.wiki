@@ -2,6 +2,8 @@ Welcome to the DigitalMarket wiki!
 
 A digital marketplace refers to an online platform where goods or services are bought, sold, or exchanged.
 
+![image](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/b37d95b0-3fe8-4245-aec3-260362b0cd28)
+
 `npx create-next-app@latest [project_name]`
 
 `cd [project_name]`
