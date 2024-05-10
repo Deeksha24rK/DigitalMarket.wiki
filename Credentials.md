@@ -1,11 +1,13 @@
 Welcome to the DigitalMarket wiki!
 
-user:
+Be connected to MongoDB
 
-deekshark36@gmail.com
-0987654321
+User:
 
-admin:
+**deekshark36@gmail.com**
+**0987654321**
 
-deeksha24rk@gmail.com
-098
+Admin:
+
+**deeksha24rk@gmail.com**
+**098**
