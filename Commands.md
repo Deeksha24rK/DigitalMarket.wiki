@@ -8,14 +8,18 @@ A digital marketplace refers to an online platform where goods or services are b
 
 `cd [project_name]`
 
-`npm run generate:types`
-
 `code .`
+
 # Settings
+
+`npm run dev`
 
 `"dev": "cross-env PAYLOAD_CONFIG_PATH=src/payload.config.ts nodemon"`
 
+`npm run generate:types`
+
 ` "generate:types": "cross-env PAYLOAD_CONFIG_PATH=src/payload.config.ts payload generate:types"`
+
 
 # Shadcn UI Library
 [https://ui.shadcn.com/](https://ui.shadcn.com/)
