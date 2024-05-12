@@ -8,6 +8,8 @@ A digital marketplace refers to an online platform where goods or services are b
 
 `cd [project_name]`
 
+`npm run generate:types`
+
 `code .`
 # Settings
 
