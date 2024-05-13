@@ -48,6 +48,9 @@ A digital marketplace refers to an online platform where goods or services are b
 #
 `npm add @trpc/client @trpc/next @trpc/react-query @trpc/server @tanstack/react-query`
 
+#
+`npx shadcn-ui@latest add skeleton`
+
 # Icons - Lucide 
 [https://lucide.dev/](https://lucide.dev/)
 
