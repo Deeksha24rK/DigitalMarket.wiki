@@ -88,6 +88,8 @@ ongodb`
 Locale for India - en_IN\
 Currency - INR
 
+Next image configuration in next.config.js
+
 # Authentication Workflow
 
 
