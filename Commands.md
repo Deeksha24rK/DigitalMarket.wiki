@@ -53,6 +53,8 @@ A digital marketplace refers to an online platform where goods or services are b
 
 #
 `npx shadcn-ui@latest add skeleton`
+#
+`npx shadcn-ui@latest add scroll-area`
 
 # Icons - Lucide 
 [https://lucide.dev/](https://lucide.dev/)
