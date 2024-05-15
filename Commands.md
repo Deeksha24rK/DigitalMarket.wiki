@@ -22,6 +22,8 @@ A digital marketplace refers to an online platform where goods or services are b
 
 `npm add swiper`
 
+`npm add zustand`
+
 # Shadcn UI Library
 [https://ui.shadcn.com/](https://ui.shadcn.com/)
 
