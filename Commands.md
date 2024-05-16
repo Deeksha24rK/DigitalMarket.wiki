@@ -103,3 +103,6 @@ Next image configuration in next.config.js
 
 ![image](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/8b877dbc-8916-4810-b447-814af382319d)
 
+![image](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/24809630-08b5-4fef-80c2-ac716d87670b)
+
+
