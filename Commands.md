@@ -105,5 +105,6 @@ Next image configuration in next.config.js
 
 ![image](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/24809630-08b5-4fef-80c2-ac716d87670b)
 
+Payment Route
 ![image](https://github.com/Deeksha24rK/DigitalMarket/assets/118977310/8a69ffcc-8377-428f-83cb-e4411b668fd3)
 
