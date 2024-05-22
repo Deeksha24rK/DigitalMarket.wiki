@@ -26,6 +26,8 @@ A digital marketplace refers to an online platform where goods or services are b
 
 `npm add stripe`
 
+`Do not push .env file , add it in gitignore`
+
 # Shadcn UI Library
 [https://ui.shadcn.com/](https://ui.shadcn.com/)
 
